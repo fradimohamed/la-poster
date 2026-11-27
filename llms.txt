@@ -1,0 +1,11 @@
+# La Poster
+
+> La Poster est une boutique en ligne de Sousse consacrée aux affiches musicales et à la décoration murale. Le catalogue présente des posters inspirés de la musique, avec des prix affichés en dinars tunisiens.
+
+## Pages principales
+
+- [Accueil](https://la-poster.vercel.app/): présentation de la boutique et de ses affiches.
+- [Produits](https://la-poster.vercel.app/produits.html): catalogue des posters musicaux.
+- [Coup de cœur](https://la-poster.vercel.app/produit-vedette.html): affiche mise en avant.
+- [À propos](https://la-poster.vercel.app/a-propos.html): présentation de La Poster.
+- [Contact](https://la-poster.vercel.app/contact.html): coordonnées et formulaire de contact.

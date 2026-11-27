@@ -1,0 +1,13 @@
+User-agent: *
+Allow: /
+Disallow: /admin.html
+Disallow: /panier.html
+Disallow: /checkout.html
+Disallow: /confirmation.html
+Disallow: /compte.html
+Disallow: /connexion.html
+Disallow: /inscription.html
+Disallow: /reinitialiser.html
+Disallow: /verification.html
+
+Sitemap: https://la-poster.vercel.app/sitemap.xml
